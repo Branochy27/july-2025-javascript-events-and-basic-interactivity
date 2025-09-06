@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Social Work Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Medical Social Work Support Portal</h1>
+    <p>Compassionate care for patients and families</p>
+    <button id="themeToggle">Switch to Dark Mode</button>
+  </header>
+
+  <!-- 🧾 Patient Intake Form -->
+  <section>
+    <h2>Patient Intake Form</h2>
+    <form id="intakeForm">
+      <label for="name">Patient Name:</label>
+      <input type="text" id="name" name="name" />
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" />
+
+      <label for="concern">Primary Concern:</label>
+      <textarea id="concern" name="concern" rows="4"></textarea>
+
+      <label for="referral">Referral Source:</label>
+      <select id="referral" name="referral">
+        <option value="">-- Select --</option>
+        <option value="doctor">Doctor</option>
+        <option value="nurse">Nurse</option>
+        <option value="self">Self</option>
+        <option value="other">Other</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- 🗒️ Case Notes -->
+  <section>
+    <h2>Case Notes</h2>
+    <textarea id="caseNotes" rows="6" placeholder="Enter case notes here..."></textarea>
+    <button id="saveNotesBtn">Save Notes</button>
+    <p id="noteStatus"></p>
+  </section>
+
+  <!-- 📚 Helpful Resources -->
+  <section>
+    <h2>Helpful Resources</h2>
+    <ul>
+      <li><a href="https://www.who.int/mental_health/en/" target="_blank">WHO Mental Health Resources</a></li>
+      <li><a href="https://www.socialworkers.org/" target="_blank">National Association of Social Workers</a></li>
+      <li><a href="https://www.cancer.org/treatment/support-programs-and-services.html" target="_blank">Support for Cancer Patients</a></li>
+    </ul>
+  </section>
+
+  <!-- ❓ FAQ Section -->
+  <section>
+    <h2>Family Support FAQ</h2>
+    <div class="faq-item">
+      <strong>What services does a medical social worker provide?</strong>
+      <div class="faq-answer">We offer emotional support, discharge planning, referrals to community resources, and help navigating insurance and financial aid.</div>
+    </div>
+    <div class="faq-item">
+      <strong>How can families get involved in care planning?</strong>
+      <div class="faq-answer">Families are encouraged to attend care meetings, ask questions, and share concerns with the care team.</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
